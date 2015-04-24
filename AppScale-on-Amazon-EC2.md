@@ -60,7 +60,7 @@ And you should see output resembling the following:
 ```
 $ appscale up
 Machine image ami-94a0a6fc does exist
-Starting AppScale 2.3.1 over the ec2 cloud.
+Starting AppScale 2.3.2 over the ec2 cloud.
 Verifying that keyname appscale-key is not already registered.
 Creating key pair: appscale-key
 Creating security group: appscale-group
