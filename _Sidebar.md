@@ -1,3 +1,6 @@
+## Wiki Home
+[[Home]]
+
 ## Running AppScale
 * How to deploy on:
   * [[Google Compute Engine|AppScale-on-Google-Compute-Engine]]
