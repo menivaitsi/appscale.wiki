@@ -1,8 +1,8 @@
 ## Running AppScale
 * How to deploy on:
-  * [[VirtualBox|AppScale-on-VirtualBox]]
-  * [[Amazon EC2|AppScale-on-Amazon-EC2]]
   * [[Google Compute Engine|AppScale-on-Google-Compute-Engine]]
+  * [[Amazon EC2|AppScale-on-Amazon-EC2]]
+  * [[VirtualBox|AppScale-on-VirtualBox]]
   * [[Virtualized Cluster|Virtualized-Cluster]]
 * [[Troubleshooting]]
 * [[FAQs]]
