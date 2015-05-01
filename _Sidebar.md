@@ -1,4 +1,4 @@
-## [[Wiki Home]]
+## [Wiki Home](https://github.com/AppScale/appscale/wiki)
 
 ## Running AppScale
 * How to deploy on:
