@@ -4,7 +4,7 @@ AppScale is an open-source cloud computing platform that automatically deploys a
 It executes automatically over public clouds such as Google Compute Engine, Amazon EC2, IBM SoftLayer, Microsoft Azure, Rackspace, Digital Ocean, OpenStack, CloudStack, Eucalyptus, as well as KVM, Xen, VirtualBox and VMWare.
 
 ## Running AppScale
-* [[Try AppScale]]
+* [[Running AppScale]]
 * [[Managing Apps, Machines, and Logs]]
 * [[Managing Users]]
 * [[Automated Data Persistence]]
