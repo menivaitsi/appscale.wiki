@@ -1,7 +1,7 @@
 # Running AppScale
 AppScale executes automatically over public clouds such as Google Compute Engine, Amazon EC2, IBM SoftLayer, Microsoft Azure, Rackspace, Digital Ocean, OpenStack, CloudStack, Eucalyptus, as well as KVM, Xen, VirtualBox and VMWare.
 
-## Take the FastStart
+## FastStart
 Get AppScale up and running in 3 steps:
 * [FastStart on Google Compute Engine](http://www.appscale.com/get-started/appscale-faststart-on-google-compute-engine/)
 * [FastStart on Amazon EC2](http://www.appscale.com/get-started/appscale-faststart-on-ec2/)
